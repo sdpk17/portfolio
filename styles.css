@@ -1,0 +1,100 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #020c1b; /* Deep navy */
+  color: #b0dfff; /* Soft blue text */
+}
+
+/* Header */
+header {
+  background-color: #020814; /* Dark blue */
+  color: #eef2f3; /* Bright accent blue */
+  padding: 2rem;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(244, 245, 245, 0.2);
+}
+
+/* Navigation */
+nav {
+  background-color: #020814;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(222, 233, 235, 0.1);
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline;
+  margin: 0 1rem;
+}
+
+nav ul li a {
+  color: #d4d3d7;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #9be61b;
+}
+
+/* Sections */
+section {
+  padding: 2rem;
+  max-width: 900px;
+  margin: auto;
+}
+
+section h2 {
+  color: #f3f4f0;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #c2f348;
+  padding-bottom: 0.5rem;
+}
+
+/* Card Style */
+.project,
+ul li,
+section > div {
+  background-color: #010811; /* Rich blue card */
+  padding: 1rem 1.5rem;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(188, 243, 7, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.project:hover,
+ul li:hover,
+section > div:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 15px rgba(223, 255, 118, 0.2);
+}
+
+/* Links */
+a {
+  color: #90e0ef;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #f1f4ec;
+}
+
+/* Footer */
+footer {
+  background-color: #020c1b; 
+  color: #90e0ef;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+  font-size: 1.0rem;
+  border-top: 1px solid #dde0e4;
+}
